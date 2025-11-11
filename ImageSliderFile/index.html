@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="slider-title">Image Slider Gallery</h1>
+        <div class="slider-container">
+            <div class="slider">
+                <img src="img1.jpg" class="slide active" alt="Image 1">
+                <img src="img2.jpg" class="slide" alt="Image 2">
+                <img src="img3.jpg" class="slide" alt="Image 3">
+                <img src="img4.jpg" class="slide" alt="Image 4">
+            </div>
+
+            <!-- Navigation buttons -->
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+
+            <!-- Thumbnails -->
+            <div class="thumbnails">
+                <img src="img1.jpg" class="thumb active" data-index="0">
+                <img src="img2.jpg" class="thumb" data-index="1">
+                <img src="img3.jpg" class="thumb" data-index="2">
+                <img src="img4.jpg" class="thumb" data-index="3">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
